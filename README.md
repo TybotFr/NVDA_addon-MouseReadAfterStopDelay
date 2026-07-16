@@ -16,6 +16,7 @@ Cela permet d'éviter d'énoncer la première syllabe de chaque élément survol
 ## Auteur
 Cet add-on est développé par Thibaud NÉDEY - Tybot.Fr (contact@tybot.fr).  
 Copyright 2026.
+
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/tybotfr)
 
 ## Licence
